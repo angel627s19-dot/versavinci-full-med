@@ -1,0 +1,9 @@
+node_modules/
+server/node_modules/
+client/node_modules/
+client/dist/
+server/data/
+server/uploads/
+.env
+*.sqlite
+*.sqlite-journal

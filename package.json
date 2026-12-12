@@ -1,0 +1,17 @@
+{
+  "name": "medical-store-management-system",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Medical Store Management & Billing System (Admin + Employee Panels, RBAC, Batch Inventory, POS Billing)",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "install:all": "npm --prefix server install && npm --prefix client install --include=dev",
+    "dev:server": "npm --prefix server run dev",
+    "dev:client": "npm --prefix client run dev",
+    "build": "npm --prefix client run build",
+    "start": "npm --prefix server start",
+    "test": "npm --prefix server test"
+  }
+}
